@@ -1,6 +1,6 @@
 # Celestial Dev Pets — 日月地
 
-Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型。
+Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型，以及 Helios 的完整九狀態動畫 atlas。
 
 > Unofficial fan-made experiment. Not affiliated with, endorsed by, or sponsored by OpenAI.
 
@@ -14,17 +14,17 @@ Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型。
 
 ## Current status
 
-**v0.1 — Character Bible / Static State Prototype**
+**v0.1 — Character Bible / Static State Prototype（原始三隻角色研究）**
 
-目前可用於：
+- 上方預覽圖與 v0.1 靜態狀態圖仍僅供角色設計、狀態參考與 renderer 原型使用。
+- Luna 和 Terra 尚未完成可安裝的動畫 atlas。
 
-- 角色設計與狀態參考
-- 獨立 renderer 原型
-- 正式 Codex 動畫寵物的孵化來源
+**Helios v0.4 — 完整九狀態 atlas（本機 smoke test：PASS）**
 
-目前不可用於：
-
-- 直接安裝成 Codex 原生動畫寵物
+- 完整 `1536 × 1872`、`8 × 9` 的 lossless RGBA WebP atlas 已通過技術與視覺 QA。
+- Crystal 於 2026-07-12 以 `helios-smoke` 在本機驗證完整候選版本：idle 播放、雙向移動及回到 idle 正常，先前的消失現象未再出現；未觀察到裁切、錯列或閃爍。
+- 詳見 [完整 atlas 最終 QA](phase4/helios/FINAL_QA.md) 與 [smoke 候選版本](phase4/helios/smoke-candidate/)；[早期部分 atlas 的 smoke test](phase2.5/helios-smoke/SMOKE_TEST.md) 是歷史紀錄，不代表完整 atlas 的結果。
+- 這是已在本機驗證的實驗候選版本，不是正式發佈的安裝套件或 Marketplace 上架。
 
 ## 官方 Codex Pet Contract
 
@@ -38,7 +38,7 @@ Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型。
 - 未使用格必須完全透明
 - 不可加入標籤、格線、邊框、gutter 或格外陰影
 
-本 repo 的 3 × 3 靜態狀態圖與上述正式規格不同。完整依據見 [`CONTRACT.md`](CONTRACT.md)。
+本 repo 的 v0.1 3 × 3 靜態狀態圖與上述正式規格不同；Helios v0.4 的完整 atlas 則依此規格完成。完整依據見 [`CONTRACT.md`](CONTRACT.md)。
 
 ## v0.1 狀態原型
 
@@ -48,7 +48,7 @@ Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型。
 6 7 8   failed / happy / glow
 ```
 
-每個狀態目前只有一張姿勢，不是逐格動畫。
+這組 v0.1 靜態原型的每個狀態只有一張姿勢，不是逐格動畫；不應與 Helios v0.4 完整 atlas 混淆。
 
 ## Roadmap
 
@@ -56,7 +56,7 @@ Helios 日、Luna 月、Terra 地的角色聖經與靜態狀態原型。
 - [x] v0.2 — Helios canonical character reference (`feat/helios-codex-pet`)
 - [x] v0.3 — Helios single-row animation proof (`idle`, final acceptance: PASS)
 - [x] v0.3.1 — Helios `running-right` proof (final acceptance: PASS)
-- [ ] v0.4 — full Codex-compatible 8 × 9 Helios atlas
+- [x] v0.4 — full Codex-compatible 8 × 9 Helios atlas (local smoke test: PASS)
 - [ ] v0.5 — Luna and Terra atlases
 - [ ] v1.0 — validated installable pet packages
 
